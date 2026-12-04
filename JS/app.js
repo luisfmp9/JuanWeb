@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const emailInput = document.getElementById('q-email');
     const errorMsg = document.getElementById('contact-error-msg');
 
-    // Evitar letras en tiempo real en el input de teléfono
+    // Bloquear letras en el teléfono en tiempo real
     if (phoneInput) {
       phoneInput.addEventListener('input', (e) => {
         e.target.value = e.target.value.replace(/[^0-9+\-()\s]/g, '');
@@ -163,10 +163,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const phoneVal = phoneInput ? phoneInput.value.trim() : '';
       const emailVal = emailInput ? emailInput.value.trim() : '';
 
-      // Ocultar mensaje de error previo por defecto
       if (errorMsg) errorMsg.style.display = 'none';
 
-      // 1. Validar que al menos uno de los dos campos esté lleno
+      // 1. Verificar que haya al menos teléfono o correo
       if (!phoneVal && !emailVal) {
         e.preventDefault();
         if (errorMsg) {
@@ -177,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return false;
       }
 
-      // 2. Si el usuario escribió un correo, validar que el formato sea correcto
+      // 2. Si ingresó correo, validar su formato
       if (emailVal) {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(emailVal)) {
@@ -191,7 +190,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      // Si todo es correcto, mostramos estado de envío en el botón
       const submitBtn = quickForm.querySelector('button[type="submit"]');
       if (submitBtn) {
         submitBtn.disabled = true;
