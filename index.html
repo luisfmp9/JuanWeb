@@ -267,11 +267,11 @@
           </details>
           <details class="faq-item">
             <summary>What are your rates and minimum charge?</summary>
-            <p>Our minimum per job is $270.00. Final pricing depends on the scope of work, project time, and materials needed. If you have a punch list of smaller repairs, we can group them together in one visit.</p>
+            <p>Our minimum per job is $270.00. Final pricing depends on the scope of work, project time, and materials needed. If you have a punch list of smaller repairs, we can group them together in one visit. Contact us with photos and details for a free estimate.</p>
           </details>
           <details class="faq-item">
             <summary>Do you offer a warranty on your work?</summary>
-            <p>Yes. All repairs and installations are backed by a 1-year workmanship warranty. If an issue comes up with our labor within 12 months, we fix it at no labor cost. For materials we supply, we also handle store warranty exchanges on defective products (customer-supplied materials remain under manufacturer warranty; normal wear and tear or accidental damage are excluded).</p>
+            <p>Yes. All of our repairs and installations are backed by a 1-year workmanship warranty. If an issue comes up with our installation or repair labor within 12 months, we will come back and fix it at no labor cost. For materials we purchase and supply for your project, we also handle store warranty exchanges if a product turns out to be defective. (Customer-supplied materials remain covered under their original manufacturer warranty; normal wear and tear or accidental damage are excluded).</p>
           </details>
           <details class="faq-item">
             <summary>What are your payment terms?</summary>
@@ -279,7 +279,7 @@
           </details>
           <details class="faq-item">
             <summary>Do you handle rental turnover cleaning and repairs between tenants?</summary>
-            <p>Yes. When tenants move out, we repair wall, floor, or countertop damage, complete deep or move-out cleaning, and prepare the unit for the next residents.</p>
+            <p>Yes. When tenants move out, we can repair wall, floor, or countertop damage, complete deep or move-out cleaning, and prepare the unit for the next residents.</p>
           </details>
           <details class="faq-item">
             <summary>How long do repairs take?</summary>
@@ -357,6 +357,11 @@
           </fieldset>
 
           <label class="form-group">
+            <span>Email Address <small style="font-weight:normal; color:var(--text-muted);">(or Phone above)</small></span>
+            <input type="email" id="q-email" name="email" placeholder="john@example.com" />
+          </label>
+
+          <label class="form-group">
             <span>Primary Service Needed *</span>
             <select id="q-service" name="service" required>
               <option value="">Select a service...</option>
@@ -377,6 +382,11 @@
             <span>Brief Project Description</span>
             <textarea id="q-details" name="details" rows="3" placeholder="Approximate dimensions, materials, or repair details..."></textarea>
           </label>
+
+          <!-- Mensaje de error dinámico si faltan ambos campos de contacto -->
+          <div id="contact-error-msg" style="display: none; color: #dc2626; font-size: 0.85rem; margin-bottom: 0.75rem; font-weight: 600;">
+            Please provide at least a Phone Number or an Email Address so we can reach you.
+          </div>
 
           <p class="form-hint" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
             Tip: You can also text photos of your repair directly to <strong>(720) 244-1802</strong> for a faster estimate.

@@ -148,7 +148,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 5. Visual feedback on submit (Web3Forms handles actual POST & redirect)
   if (quickForm) {
-    quickForm.addEventListener('submit', () => {
+    const phoneInput = document.getElementById('q-phone');
+    const emailInput = document.getElementById('q-email');
+    const errorMsg = document.getElementById('contact-error-msg');
+
+    // Evitar letras en tiempo real en el input de teléfono
+    if (phoneInput) {
+      phoneInput.addEventListener('input', (e) => {
+        e.target.value = e.target.value.replace(/[^0-9+\-()\s]/g, '');
+      });
+    }
+
+    quickForm.addEventListener('submit', (e) => {
+      const phoneVal = phoneInput ? phoneInput.value.trim() : '';
+      const emailVal = emailInput ? emailInput.value.trim() : '';
+
+      // Ocultar mensaje de error previo por defecto
+      if (errorMsg) errorMsg.style.display = 'none';
+
+      // 1. Validar que al menos uno de los dos campos esté lleno
+      if (!phoneVal && !emailVal) {
+        e.preventDefault();
+        if (errorMsg) {
+          errorMsg.textContent = 'Please provide at least a Phone Number or an Email Address so we can reach you.';
+          errorMsg.style.display = 'block';
+        }
+        if (phoneInput) phoneInput.focus();
+        return false;
+      }
+
+      // 2. Si el usuario escribió un correo, validar que el formato sea correcto
+      if (emailVal) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(emailVal)) {
+          e.preventDefault();
+          if (errorMsg) {
+            errorMsg.textContent = 'Please enter a valid email address (e.g., john@example.com).';
+            errorMsg.style.display = 'block';
+          }
+          if (emailInput) emailInput.focus();
+          return false;
+        }
+      }
+
+      // Si todo es correcto, mostramos estado de envío en el botón
       const submitBtn = quickForm.querySelector('button[type="submit"]');
       if (submitBtn) {
         submitBtn.disabled = true;
