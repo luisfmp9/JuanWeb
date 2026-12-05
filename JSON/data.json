@@ -16,7 +16,7 @@
       "description": "Patching holes, fixing cracks and ceiling drywall, taping, texture matching, full wall installation, and new drywall installation.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Seamless Texture Matching", "Ceiling & Wall Patching", "Priming & Paint-Ready"]
+      "features": ["Wall & Ceiling Hole Repairs", "Crack & Seam Repairs", "Texture Matching & Finishing"]
     },
     {
       "id": "painting-caulking",
@@ -25,7 +25,7 @@
       "description": "Interior and exterior painting, room touch-ups, trim and baseboard painting, furniture moving as needed, and caulking/sealing for bathrooms, kitchens, windows, and siding gaps.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Full Make-Ready Prep", "Wall, Floor & Counter Repairs", "Deep Move-Out Cleaning"]
+      "features": ["Interior & Exterior Painting", "Trim & Baseboard Painting", "Caulking & Weather Sealing"]
     },
     {
       "id": "Fence Work",
@@ -34,7 +34,7 @@
       "description": "Wood and vinyl fence repairs, gate adjustments, replacing damaged sections, fence cleaning, and staining.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Wood & Vinyl Repairs", "Gate Alignment & Hardware", "Cleaning & Weather Staining"]
+      "features": ["Wood & Vinyl Fence Repairs", "Gate & Hinge Adjustments", "Fence Staining & Maintenance"]
     },
     {
       "id": "Doors & Windows",
@@ -43,7 +43,7 @@
       "description": "Door repairs, frame/jamb and hardware fixes, hinge adjustments, lock and handle installation, door and window replacement, attic doors, and screen repair or replacement.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Level 5 Smooth Finish", "Water Damage Restoration", "Partition Walls"]
+      "features": ["Door & Frame Repairs", "Lock, Handle & Hinge Installation", "Window & Screen Repairs"]
     },
     {
       "id": "Carpentry, Trim & Shelving",
@@ -52,7 +52,7 @@
       "description": "Baseboards, door and window casing, crown molding, chair rails, wainscoting, faux beams, stair trim, cabinet/shelving installation and repair, and furniture assembly or TV/shelf/curtain mounting.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Code-Compliant Work", "On-Time Milestones", "Clean Jobsite Guarantee"]
+      "features": ["Baseboard & Crown Molding Installation", "Custom Shelving & Cabinet Installation", "Furniture Assembly & TV Mounting"]
     },
     {
       "id": "Gutters & Exterior / Yard",
@@ -61,7 +61,7 @@
       "description": "Gutter cleaning, leak repair, downspout adjustments, gutter installation, deck board/railing/stair repairs, deck staining and sealing, siding repairs (wood, fiber cement/hardy, vinyl, brick, stucco), lawn mowing, leaf blowing, and yard cleanup.",
       "minPrice": "$270",
       "unit": "minimum service",
-      "features": ["Code-Compliant Work", "On-Time Milestones", "Clean Jobsite Guarantee"]
+      "features": ["Gutter Cleaning & Downspout Repairs", "Deck & Siding Maintenance", "Lawn Mowing, Leaf Removal & Yard Cleanup"]
     },
     {
       "id": "Electrical & Plumbing",
@@ -70,7 +70,7 @@
       "description": "Light fixtures, ceiling fans, chandeliers, outlets, switches, smoke detectors, smart home device setup, faucet swaps, leaky under-sink pipes, toilet repairs, and garbage disposals.",
       "minPrice": "$500",
       "unit": "minimum service",
-      "features": ["Code-Compliant Work", "On-Time Milestones", "Clean Jobsite Guarantee"]
+      "features": ["Light Fixture & Ceiling Fan Installation", "Outlet, Switch & Smoke Detector Replacement", "Faucet, Toilet & Minor Plumbing Repairs"]
     },
     {
       "id": "Flooring & Garage",
@@ -79,7 +79,7 @@
       "description": "Installation of wood, laminate, tile (porcelain, ceramic, stone, marble), and garage door, opener, and storage/organization setup.",
       "minPrice": "$800",
       "unit": "minimum service",
-      "features": ["Code-Compliant Work", "On-Time Milestones", "Clean Jobsite Guarantee"]
+      "features": ["Laminate, Tile & Flooring Installation", "Flooring Repairs & Replacements", "Garage Door & Opener Maintenance"]
     },
     {
       "id": "Commercial Maintenance",
@@ -88,7 +88,7 @@
       "description": "Repairs and maintenance for retail, office, and restaurant spaces—including walls, ceilings, flooring, tile, trim, lighting, and scheduling options around business hours to limit disruption.",
       "minPrice": "$500",
       "unit": "minimum service",
-      "features": ["Code-Compliant Work", "On-Time Milestones", "Clean Jobsite Guarantee"]
+      "features": ["Office & Retail Property Repairs", "Lighting, Flooring & Wall Maintenance", "Scheduled Preventive Maintenance"]
     },
     {
       "id": "Cleaning & Move-Out Turnovers",
@@ -97,7 +97,7 @@
       "description": "Deep cleaning, move-out cleaning, and apartment turnover/make-ready work, including repairing damaged walls, floors, or countertops, cleaning thoroughly, and getting the unit ready for the next tenants.",
       "minPrice": "$4000",
       "unit": "minimum service",
-      "features": ["Full Make-Ready Prep", "Wall, Floor & Counter Repairs", "Deep Move-Out Cleaning"]
+      "features": ["Apartment Deep Cleaning", "Move-In & Move-Out Cleaning", "Unit Make-Ready & Turnover Preparation"]
     }
   ],
   "testimonials": [

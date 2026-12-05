@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <span class="service-cat">${service.category}</span>
           <h3>${service.title}</h3>
           <p>${service.description}</p>
-          <ul class="service-features">
+          <ul class="service-features inline-check-list">
             ${service.features.map(feat => `<li>${feat}</li>`).join('')}
           </ul>
         </header>
