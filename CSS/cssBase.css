@@ -1244,6 +1244,21 @@ form .btn.btn-block:not([type="submit"]):hover {
   margin-bottom: 0;
 }
 
+/* Top Bar Location Badge (Informativo) */
+.top-bar-links .top-bar-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--silver-mid);
+  font-weight: 600;
+  cursor: default;
+}
+
+.top-bar-location .location-icon {
+  fill: #60a5fa;
+  flex-shrink: 0;
+}
+
 @media (max-width: 768px) {
   .about-intro-layout {
     grid-template-columns: 1fr;
