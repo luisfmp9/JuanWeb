@@ -61,27 +61,42 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderServices(services) {
     if (!servicesGrid || !services) return;
-    servicesGrid.innerHTML = services.map((service, index) => `
-      <article class="service-card reveal" style="transition-delay: ${(index % 3) * 0.1}s">
-        <header>
-          <span class="service-cat">${service.category}</span>
-          <h3>${service.title}</h3>
-          <p>${service.description}</p>
-          <ul class="service-features inline-check-list">
-            ${service.features.map(feat => `<li>${feat}</li>`).join('')}
-          </ul>
-        </header>
-        <footer class="service-price-box">
+    servicesGrid.innerHTML = services.map((service, index) => {
+      const hasMinPrice =
+        service.minPrice !== null &&
+        service.minPrice !== undefined &&
+        String(service.minPrice).trim() !== '' &&
+        String(service.minPrice).trim().toUpperCase() !== 'N/A';
+
+      const priceMarkup = hasMinPrice
+        ? `
           <p>
             <span class="price-label">Starting at</span>
             <strong class="price-value">${service.minPrice}</strong>
           </p>
-          <button type="button" class="btn-select-service" data-service="${service.title}">
-            Select Service
-          </button>
-        </footer>
-      </article>
-    `).join('');
+        `
+        : '';
+
+      return `
+        <article class="service-card reveal" style="transition-delay: ${(index % 3) * 0.1}s">
+          <header>
+            <span class="service-cat">${service.category}</span>
+            <h3>${service.title}</h3>
+            <p>${service.description}</p>
+            <ul class="service-features inline-check-list">
+              ${service.features.map(feat => `<li>${feat}</li>`).join('')}
+            </ul>
+          </header>
+          <footer class="service-price-box ${hasMinPrice ? '' : 'is-quote-only'}">
+            ${priceMarkup}
+            <button type="button" class="btn-select-service" data-service="${service.title}">
+              Select Service
+            </button>
+          </footer>
+        </article>
+      `;
+    }).join('');
+
 
     // --- CENTRAR AUTOMÁTICAMENTE LA ÚLTIMA TARJETA SI QUEDA SOLA ---
     const adjustOrphanCards = () => {

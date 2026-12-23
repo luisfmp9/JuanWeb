@@ -483,6 +483,26 @@ fieldset {
   border: 1px solid var(--border-light);
 }
 
+.service-price-box.is-quote-only {
+  justify-content: center;
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--silver-mid);
+  padding: 0.85rem 1rem;
+}
+
+.service-price-box.is-quote-only .btn-select-service {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, var(--blue-accent), var(--navy-primary));
+  font-size: 0.9rem;
+}
+
+.service-price-box.is-quote-only .btn-select-service:hover {
+  background: linear-gradient(135deg, var(--blue-hover), var(--blue-accent));
+}
+
+
 .price-label {
   font-size: 0.78rem;
   color: var(--text-muted);
