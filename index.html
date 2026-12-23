@@ -469,14 +469,19 @@
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <p>&copy; 2027 Juan Narro (juannarrollc.com). All rights reserved.</p>
+        <p>&copy; <span id="copyright-year">2027</span> Juan Narro (juannarrollc.com). All rights reserved.</p>
         <p class="dev-credit">
-          <a href="https://www.filogames.com/" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;"><strong>Filo Games</strong></a> &bull; &copy; 2027 FILO GAMES S.A.C. All rights reserved.
+          <a href="https://www.filogames.com/" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;"><strong>Filo Games</strong></a> &bull; &copy; <span id="copyright-year">2027</span> FILO GAMES S.A.C. All rights reserved.
         </p>
       </div>
     </div>
   </footer>
 
   <script src="JS/app.js"></script>
+  <script>
+    const currentYear = new Date().getFullYear();
+    document.getElementById("copyright-year").textContent = Math.max(2027, currentYear);
+  </script>
+  
 </body>
 </html>
